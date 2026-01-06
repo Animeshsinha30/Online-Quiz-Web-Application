@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Application</title>
+    <!-- Use absolute-root paths so Vercel serves the files correctly -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        
+        <!-- Start Screen -->
+        <div class="screen start-screen" id="startScreen">
+            <div class="start-content">
+                <h1>Online Quiz Application</h1>
+                <p class="subtitle">Test your knowledge with our quiz!</p>
+                <button class="btn btn-primary" id="startBtn">Start Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen quiz-screen" id="quizScreen">
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text" id="progressText">Question 1 of 5</p>
+            </div>
+
+            <div class="question-container">
+                <h2 class="question-text" id="questionText"></h2>
+                
+                <div class="options-container" id="optionsContainer">
+                    <!-- Options will be added here -->
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="btn btn-secondary" id="nextBtn" disabled>Next</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div class="screen result-screen" id="resultScreen">
+            <div class="result-content">
+                <h1>Quiz Completed!</h1>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="scoreNumber">0</span> / 5
+                    </div>
+                    <p class="score-percentage" id="scorePercentage">0%</p>
+                </div>
+                <div class="score-details">
+                    <p><strong>Total Questions:</strong> <span id="totalQuestions">5</span></p>
+                    <p><strong>Correct Answers:</strong> <span id="correctAnswers">0</span></p>
+                    <p><strong>Wrong Answers:</strong> <span id="wrongAnswers">0</span></p>
+                </div>
+                <div class="result-buttons">
+                    <button class="btn btn-primary" id="restartBtn">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/js/script.js" defer></script>
+</body>
+</html>
